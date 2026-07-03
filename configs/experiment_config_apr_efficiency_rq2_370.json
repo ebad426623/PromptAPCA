@@ -1,0 +1,31 @@
+{
+  "project_root": ".",
+  "run_name_prefix": "apr_efficiency_rq2_370",
+
+  "model_name": "qwen2.5-coder:7b",
+  "temperature": 0.0,
+  "num_predict": 1024,
+  "max_retries": 2,
+  "retry_delay_seconds": 1.0,
+  "random_seed": 42,
+
+  "dataset_path": "data/processed/apr_efficiency_subset_370_balanced_complete.csv",
+  "output_dir": "outputs/apr_efficiency_rq2_370",
+
+  "selected_content_configs": [
+    "patch_buggy_method"
+  ],
+
+  "selected_strategy_configs": [
+    "zero_shot",
+    "cot"
+  ],
+
+  "notes": {
+    "rq": "RQ2 robustness",
+    "purpose": "Repeat RQ2 zero-shot vs CoT comparison on the 370-sample robustness subset.",
+    "best_rq1_370_content_config": "patch_buggy_method",
+    "few_shot_note": "Few-shot is omitted for the 370-sample robustness run because the 370 subset uses all 185 fully enriched correct patches, leaving no disjoint correct examples for a clean few-shot pool.",
+    "expected_predictions": 740
+  }
+}

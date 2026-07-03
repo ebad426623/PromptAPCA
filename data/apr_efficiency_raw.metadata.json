@@ -1,0 +1,20 @@
+{
+  "source_repo": "TruX-DTF/APR-Efficiency",
+  "fl_condition": "PFL",
+  "total_patches": 456,
+  "label_distribution": {
+    "overfitting": 267,
+    "correct": 189
+  },
+  "columns": [
+    "patch_id",
+    "patch",
+    "label",
+    "project",
+    "bug_id",
+    "apr_tool",
+    "fl_condition",
+    "source_path",
+    "patch_hash"
+  ]
+}

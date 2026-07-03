@@ -1,0 +1,44 @@
+{
+  "project_root": ".",
+  "run_name_prefix": "apr_efficiency_rq1_370",
+
+  "model_name": "qwen2.5-coder:7b",
+  "temperature": 0.0,
+  "num_predict": 1024,
+  "max_retries": 2,
+  "retry_delay_seconds": 1.0,
+  "random_seed": 42,
+
+  "dataset_path": "data/processed/apr_efficiency_subset_370_balanced_complete.csv",
+  "output_dir": "outputs/apr_efficiency_rq1_370",
+
+  "selected_content_configs": [
+    "patch_only",
+    "failing_test_only",
+    "buggy_method_only",
+    "passing_tests_only",
+
+    "patch_failing_test",
+    "patch_buggy_method",
+    "patch_passing_tests",
+    "failing_test_buggy_method",
+    "failing_test_passing_tests",
+    "buggy_method_passing_tests",
+
+    "patch_failing_test_buggy_method",
+    "patch_failing_test_passing_tests",
+    "patch_buggy_method_passing_tests",
+    "patch_failing_test_buggy_method_passing_tests"
+  ],
+
+  "selected_strategy_configs": [
+    "zero_shot"
+  ],
+
+  "notes": {
+    "rq": "RQ1 robustness",
+    "purpose": "Repeat RQ1 on the largest balanced fully enriched APR-Efficiency subset.",
+    "dataset": "370 samples: 185 correct and 185 overfitting.",
+    "expected_predictions": 5180
+  }
+}

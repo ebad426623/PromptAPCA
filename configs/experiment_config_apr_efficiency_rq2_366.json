@@ -1,0 +1,37 @@
+{
+  "project_root": ".",
+  "run_name_prefix": "apr_efficiency_rq2_366",
+
+  "model_name": "qwen2.5-coder:7b",
+  "temperature": 0.0,
+  "num_predict": 1024,
+  "max_retries": 2,
+  "retry_delay_seconds": 1.0,
+  "random_seed": 42,
+
+  "dataset_path": "data/processed/apr_efficiency_subset_366_balanced_complete.csv",
+  "few_shot_examples_path": "data/processed/apr_efficiency_few_shot_pool_366_complete.csv",
+  "few_shot_examples_per_label": 2,
+  "few_shot_sampling_mode": "per_target",
+
+  "output_dir": "outputs/apr_efficiency_rq2_366",
+
+  "selected_content_configs": [
+    "patch_buggy_method"
+  ],
+
+  "selected_strategy_configs": [
+    "zero_shot",
+    "few_shot",
+    "cot"
+  ],
+
+  "notes": {
+    "rq": "RQ2 robustness",
+    "purpose": "Repeat RQ2 prompting strategy comparison on a large balanced subset while preserving a disjoint balanced few-shot pool.",
+    "best_content_config": "patch_buggy_method",
+    "dataset": "366 samples: 183 correct and 183 overfitting.",
+    "few_shot_note": "The 366 subset leaves exactly 2 correct patches outside the evaluation set, allowing a disjoint balanced 4-shot prompt with 2 correct and 2 overfitting examples.",
+    "expected_predictions": 1098
+  }
+}

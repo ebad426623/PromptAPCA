@@ -1,0 +1,52 @@
+{
+  "created_at_utc": "2026-05-01T21:27:28+00:00",
+  "input_csv": "data/apr_efficiency_enriched.csv",
+  "defects4j_json": "defects4j-bugs.json",
+  "output_csv": "data/apr_efficiency_enriched_with_methods.csv",
+  "work_dir": "defects4j_work",
+  "total_rows": 456,
+  "label_distribution": {
+    "correct": 189,
+    "overfitting": 267
+  },
+  "rows_with_buggy_method": 450,
+  "rows_without_buggy_method": 6,
+  "unique_bugs_processed": 146,
+  "unique_bugs_with_buggy_method": 142,
+  "unique_bugs_without_buggy_method": 4,
+  "max_bugs": null,
+  "columns": [
+    "patch_id",
+    "patch",
+    "label",
+    "project",
+    "bug_id",
+    "apr_tool",
+    "fl_condition",
+    "source_path",
+    "patch_hash",
+    "metadata_found",
+    "failing_test",
+    "error_message",
+    "failing_tests_json",
+    "changed_files",
+    "developer_diff",
+    "repair_actions",
+    "repair_patterns",
+    "revision_id",
+    "program",
+    "bug_metrics",
+    "observations",
+    "buggy_method",
+    "passing_tests",
+    "buggy_method_found",
+    "buggy_method_source_files",
+    "buggy_method_count",
+    "buggy_method_error"
+  ],
+  "notes": {
+    "buggy_method": "Extracted from Defects4J buggy checkouts using changedFiles line metadata.",
+    "buggy_method_found": "True when at least one method was extracted for the bug.",
+    "passing_tests": "Not extracted by this script."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "created_at_utc": "2026-05-01T23:49:38+00:00",
+  "source_dataset": "data/apr_efficiency_enriched_complete.csv",
+  "subset_path": "data/processed/apr_efficiency_subset_200_balanced_complete.csv",
+  "seed": 42,
+  "require_buggy_method": true,
+  "require_passing_tests": true,
+  "source_rows_before_filtering": 456,
+  "source_rows_after_filtering": 450,
+  "available_label_distribution_after_filtering": {
+    "overfitting": 265,
+    "correct": 185
+  },
+  "counts": {
+    "total": 200,
+    "correct": 100,
+    "overfitting": 100
+  },
+  "columns": [
+    "patch_id",
+    "patch",
+    "label",
+    "project",
+    "bug_id",
+    "apr_tool",
+    "fl_condition",
+    "source_path",
+    "patch_hash",
+    "metadata_found",
+    "failing_test",
+    "error_message",
+    "failing_tests_json",
+    "changed_files",
+    "developer_diff",
+    "repair_actions",
+    "repair_patterns",
+    "revision_id",
+    "program",
+    "bug_metrics",
+    "observations",
+    "buggy_method",
+    "passing_tests",
+    "buggy_method_found",
+    "buggy_method_source_files",
+    "buggy_method_count",
+    "buggy_method_error",
+    "passing_tests_found",
+    "passing_test_classes",
+    "passing_test_count",
+    "passing_tests_error"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "experiment_name": "apr_efficiency_rq1_content_ablation",
+  "run_name_prefix": "apr_efficiency_rq1",
+  "project_root": ".",
+  "dataset_path": "data/processed/apr_efficiency_subset_200_balanced_complete.csv",
+  "output_dir": "outputs/apr_efficiency_rq1",
+
+  "model_name": "qwen2.5-coder:7b",
+  "temperature": 0.0,
+  "num_predict": 1024,
+  "max_retries": 2,
+  "retry_delay_seconds": 1.0,
+
+  "random_seed": 42,
+
+  "selected_content_configs": [
+    "patch_only",
+    "failing_test_only",
+    "buggy_method_only",
+    "passing_tests_only",
+
+    "patch_failing_test",
+    "patch_buggy_method",
+    "patch_passing_tests",
+    "failing_test_buggy_method",
+    "failing_test_passing_tests",
+    "buggy_method_passing_tests",
+
+    "patch_failing_test_buggy_method",
+    "patch_failing_test_passing_tests",
+    "patch_buggy_method_passing_tests",
+    "patch_failing_test_buggy_method_passing_tests"
+  ],
+
+  "selected_strategy_configs": [
+    "zero_shot"
+  ],
+
+  "notes": {
+    "rq": "RQ1",
+    "purpose": "Evaluate how prompt content affects LLM-based automated patch correctness assessment.",
+    "strategy_control": "Prompting strategy is fixed to zero-shot so performance differences isolate the effect of provided context.",
+    "dataset": "Balanced 200-sample APR-Efficiency subset with patch, failing_test, buggy_method, and passing_tests available for every selected row.",
+    "num_content_configs": 14,
+    "expected_predictions": 2800
+  }
+}
